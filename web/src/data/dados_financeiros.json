@@ -1,0 +1,1007 @@
+{
+  "metadados": {
+    "fonte": "Plaid",
+    "ambiente": "Sandbox",
+    "dados_ficticios": true,
+    "moeda": "USD",
+    "periodo_analisado": {
+      "inicio": "2026-09-20",
+      "fim": "2026-12-10"
+    },
+    "data_consulta_saldos": null,
+    "convencao_valores": "Nas transações, saídas são positivas e entradas são negativas. Saldos de cartões e empréstimos representam dívidas. Os valores disponíveis nessas contas representam crédito.",
+    "criterio_despesas": "Compras efetivadas, sem transferências, pagamentos de dívida ou créditos de viagens. Percentuais de 0 a 100."
+  },
+  "contas": [
+    {
+      "nome": "Plaid Checking",
+      "tipo": "depósito",
+      "subtipo": "conta corrente",
+      "saldo_atual": 110,
+      "saldo_disponivel": 100,
+      "limite_credito": null,
+      "moeda": "USD"
+    },
+    {
+      "nome": "Plaid Saving",
+      "tipo": "depósito",
+      "subtipo": "poupança",
+      "saldo_atual": 210,
+      "saldo_disponivel": 200,
+      "limite_credito": null,
+      "moeda": "USD"
+    },
+    {
+      "nome": "Plaid CD",
+      "tipo": "depósito",
+      "subtipo": "certificado de depósito",
+      "saldo_atual": 1000,
+      "saldo_disponivel": null,
+      "limite_credito": null,
+      "moeda": "USD"
+    },
+    {
+      "nome": "Plaid Credit Card",
+      "tipo": "cartão de crédito",
+      "subtipo": "cartão de crédito",
+      "saldo_atual": 410,
+      "saldo_disponivel": null,
+      "limite_credito": 2000,
+      "moeda": "USD"
+    },
+    {
+      "nome": "Plaid Money Market",
+      "tipo": "depósito",
+      "subtipo": "mercado monetário",
+      "saldo_atual": 43200,
+      "saldo_disponivel": 43200,
+      "limite_credito": null,
+      "moeda": "USD"
+    },
+    {
+      "nome": "Plaid IRA",
+      "tipo": "investimento",
+      "subtipo": "IRA",
+      "saldo_atual": 320.76,
+      "saldo_disponivel": null,
+      "limite_credito": null,
+      "moeda": "USD"
+    },
+    {
+      "nome": "Plaid 401k",
+      "tipo": "investimento",
+      "subtipo": "401(k)",
+      "saldo_atual": 23631.9805,
+      "saldo_disponivel": null,
+      "limite_credito": null,
+      "moeda": "USD"
+    },
+    {
+      "nome": "Plaid Student Loan",
+      "tipo": "empréstimo",
+      "subtipo": "estudantil",
+      "saldo_atual": 65262,
+      "saldo_disponivel": null,
+      "limite_credito": null,
+      "moeda": "USD"
+    },
+    {
+      "nome": "Plaid Mortgage",
+      "tipo": "empréstimo",
+      "subtipo": "imobiliário",
+      "saldo_atual": 56302.06,
+      "saldo_disponivel": null,
+      "limite_credito": null,
+      "moeda": "USD"
+    },
+    {
+      "nome": "Plaid HSA",
+      "tipo": "depósito",
+      "subtipo": "poupança para saúde",
+      "saldo_atual": 6009,
+      "saldo_disponivel": 6009,
+      "limite_credito": null,
+      "moeda": "USD"
+    },
+    {
+      "nome": "Plaid Cash Management",
+      "tipo": "depósito",
+      "subtipo": "gestão de caixa",
+      "saldo_atual": 12060,
+      "saldo_disponivel": 12060,
+      "limite_credito": null,
+      "moeda": "USD"
+    },
+    {
+      "nome": "Plaid Auto Loan",
+      "tipo": "empréstimo",
+      "subtipo": "veicular",
+      "saldo_atual": 23211.33,
+      "saldo_disponivel": null,
+      "limite_credito": null,
+      "moeda": "USD"
+    },
+    {
+      "nome": "Plaid Home Equity Line of Credit",
+      "tipo": "empréstimo",
+      "subtipo": "crédito com garantia imobiliária",
+      "saldo_atual": 13500.5,
+      "saldo_disponivel": 47647.5,
+      "limite_credito": 61148,
+      "moeda": "USD"
+    },
+    {
+      "nome": "Plaid Business Credit Card",
+      "tipo": "cartão de crédito",
+      "subtipo": "cartão de crédito",
+      "saldo_atual": 5020,
+      "saldo_disponivel": 4980,
+      "limite_credito": 10000,
+      "moeda": "USD"
+    }
+  ],
+  "resumo_financeiro": {
+    "conta_corrente_e_poupanca": {
+      "saldo_atual": 320,
+      "saldo_disponivel": 300
+    },
+    "dividas": {
+      "cartoes": 5430,
+      "emprestimos": 158275.89,
+      "total": 163705.89
+    },
+    "limites_credito": {
+      "cartoes": 12000,
+      "linha_com_garantia_imobiliaria": 61148
+    },
+    "transacoes_validas": 48,
+    "efetivadas": 48,
+    "pendentes": 0,
+    "despesas_brutas": 6587.88,
+    "por_tipo": [
+      {
+        "tipo": "Despesa de consumo",
+        "quantidade": 30,
+        "total": 6587.88
+      },
+      {
+        "tipo": "Outro pagamento de dívida",
+        "quantidade": 3,
+        "total": 6235.5
+      },
+      {
+        "tipo": "Transferência de entrada",
+        "quantidade": 3,
+        "total": -12.66
+      },
+      {
+        "tipo": "Crédito associado a viagens",
+        "quantidade": 3,
+        "total": -1500
+      },
+      {
+        "tipo": "Transferência de saída",
+        "quantidade": 6,
+        "total": 20550
+      },
+      {
+        "tipo": "Pagamento de cartão",
+        "quantidade": 3,
+        "total": 75
+      },
+      {
+        "tipo": "Receita",
+        "quantidade": 0,
+        "total": null
+      }
+    ]
+  },
+  "transacoes": [
+    {
+      "data": "2026-09-20",
+      "descricao": "Madison Bicycle Shop",
+      "estabelecimento": "Madison Bicycle Shop",
+      "categoria": "Transporte",
+      "tipo": "Despesa de consumo",
+      "valor": 500,
+      "moeda": "USD",
+      "pendente": false
+    },
+    {
+      "data": "2026-09-20",
+      "descricao": "KFC",
+      "estabelecimento": "KFC",
+      "categoria": "Alimentação e bebidas",
+      "tipo": "Despesa de consumo",
+      "valor": 500,
+      "moeda": "USD",
+      "pendente": false
+    },
+    {
+      "data": "2026-09-20",
+      "descricao": "AUTOMATIC PAYMENT - THANK",
+      "estabelecimento": null,
+      "categoria": "Pagamentos de dívida",
+      "tipo": "Outro pagamento de dívida",
+      "valor": 2078.5,
+      "moeda": "USD",
+      "pendente": false
+    },
+    {
+      "data": "2026-09-21",
+      "descricao": "Tectra Inc",
+      "estabelecimento": "Tectra Inc",
+      "categoria": "Moradia e serviços essenciais",
+      "tipo": "Despesa de consumo",
+      "valor": 500,
+      "moeda": "USD",
+      "pendente": false
+    },
+    {
+      "data": "2026-09-24",
+      "descricao": "Uber SF**POOL**",
+      "estabelecimento": "Uber",
+      "categoria": "Transporte",
+      "tipo": "Despesa de consumo",
+      "valor": 6.33,
+      "moeda": "USD",
+      "pendente": false
+    },
+    {
+      "data": "2026-09-26",
+      "descricao": "United Airlines",
+      "estabelecimento": "United Airlines",
+      "categoria": "Viagens",
+      "tipo": "Despesa de consumo",
+      "valor": 500,
+      "moeda": "USD",
+      "pendente": false
+    },
+    {
+      "data": "2026-10-06",
+      "descricao": "INTRST PYMNT",
+      "estabelecimento": null,
+      "categoria": "Transferência de entrada",
+      "tipo": "Transferência de entrada",
+      "valor": -4.22,
+      "moeda": "USD",
+      "pendente": false
+    },
+    {
+      "data": "2026-10-07",
+      "descricao": "SparkFun",
+      "estabelecimento": "SparkFun",
+      "categoria": "Mercadorias em geral",
+      "tipo": "Despesa de consumo",
+      "valor": 89.4,
+      "moeda": "USD",
+      "pendente": false
+    },
+    {
+      "data": "2026-10-08",
+      "descricao": "McDonald's",
+      "estabelecimento": "McDonald's",
+      "categoria": "Alimentação e bebidas",
+      "tipo": "Despesa de consumo",
+      "valor": 12,
+      "moeda": "USD",
+      "pendente": false
+    },
+    {
+      "data": "2026-10-08",
+      "descricao": "Starbucks",
+      "estabelecimento": "Starbucks",
+      "categoria": "Alimentação e bebidas",
+      "tipo": "Despesa de consumo",
+      "valor": 4.33,
+      "moeda": "USD",
+      "pendente": false
+    },
+    {
+      "data": "2026-10-09",
+      "descricao": "United Airlines",
+      "estabelecimento": "United Airlines",
+      "categoria": "Viagens",
+      "tipo": "Crédito associado a viagens",
+      "valor": -500,
+      "moeda": "USD",
+      "pendente": false
+    },
+    {
+      "data": "2026-10-09",
+      "descricao": "Touchstone Climbing",
+      "estabelecimento": "Touchstone Climbing",
+      "categoria": "Cuidados pessoais",
+      "tipo": "Despesa de consumo",
+      "valor": 78.5,
+      "moeda": "USD",
+      "pendente": false
+    },
+    {
+      "data": "2026-10-10",
+      "descricao": "CD DEPOSIT .INITIAL.",
+      "estabelecimento": null,
+      "categoria": "Transferência de saída",
+      "tipo": "Transferência de saída",
+      "valor": 1000,
+      "moeda": "USD",
+      "pendente": false
+    },
+    {
+      "data": "2026-10-10",
+      "descricao": "ACH Electronic CreditGUSTO PAY",
+      "estabelecimento": null,
+      "categoria": "Transferência de saída",
+      "tipo": "Transferência de saída",
+      "valor": 5850,
+      "moeda": "USD",
+      "pendente": false
+    },
+    {
+      "data": "2026-10-11",
+      "descricao": "Uber SF**POOL**",
+      "estabelecimento": "Uber",
+      "categoria": "Transporte",
+      "tipo": "Despesa de consumo",
+      "valor": 5.4,
+      "moeda": "USD",
+      "pendente": false
+    },
+    {
+      "data": "2026-10-11",
+      "descricao": "CREDIT CARD PAYMENT",
+      "estabelecimento": null,
+      "categoria": "Pagamentos de dívida",
+      "tipo": "Pagamento de cartão",
+      "valor": 25,
+      "moeda": "USD",
+      "pendente": false
+    },
+    {
+      "data": "2026-10-20",
+      "descricao": "Madison Bicycle Shop",
+      "estabelecimento": "Madison Bicycle Shop",
+      "categoria": "Transporte",
+      "tipo": "Despesa de consumo",
+      "valor": 500,
+      "moeda": "USD",
+      "pendente": false
+    },
+    {
+      "data": "2026-10-20",
+      "descricao": "KFC",
+      "estabelecimento": "KFC",
+      "categoria": "Alimentação e bebidas",
+      "tipo": "Despesa de consumo",
+      "valor": 500,
+      "moeda": "USD",
+      "pendente": false
+    },
+    {
+      "data": "2026-10-20",
+      "descricao": "AUTOMATIC PAYMENT - THANK",
+      "estabelecimento": null,
+      "categoria": "Pagamentos de dívida",
+      "tipo": "Outro pagamento de dívida",
+      "valor": 2078.5,
+      "moeda": "USD",
+      "pendente": false
+    },
+    {
+      "data": "2026-10-21",
+      "descricao": "Tectra Inc",
+      "estabelecimento": "Tectra Inc",
+      "categoria": "Moradia e serviços essenciais",
+      "tipo": "Despesa de consumo",
+      "valor": 500,
+      "moeda": "USD",
+      "pendente": false
+    },
+    {
+      "data": "2026-10-24",
+      "descricao": "Uber SF**POOL**",
+      "estabelecimento": "Uber",
+      "categoria": "Transporte",
+      "tipo": "Despesa de consumo",
+      "valor": 6.33,
+      "moeda": "USD",
+      "pendente": false
+    },
+    {
+      "data": "2026-10-26",
+      "descricao": "United Airlines",
+      "estabelecimento": "United Airlines",
+      "categoria": "Viagens",
+      "tipo": "Despesa de consumo",
+      "valor": 500,
+      "moeda": "USD",
+      "pendente": false
+    },
+    {
+      "data": "2026-11-05",
+      "descricao": "INTRST PYMNT",
+      "estabelecimento": null,
+      "categoria": "Transferência de entrada",
+      "tipo": "Transferência de entrada",
+      "valor": -4.22,
+      "moeda": "USD",
+      "pendente": false
+    },
+    {
+      "data": "2026-11-06",
+      "descricao": "SparkFun",
+      "estabelecimento": "SparkFun",
+      "categoria": "Mercadorias em geral",
+      "tipo": "Despesa de consumo",
+      "valor": 89.4,
+      "moeda": "USD",
+      "pendente": false
+    },
+    {
+      "data": "2026-11-07",
+      "descricao": "McDonald's",
+      "estabelecimento": "McDonald's",
+      "categoria": "Alimentação e bebidas",
+      "tipo": "Despesa de consumo",
+      "valor": 12,
+      "moeda": "USD",
+      "pendente": false
+    },
+    {
+      "data": "2026-11-07",
+      "descricao": "Starbucks",
+      "estabelecimento": "Starbucks",
+      "categoria": "Alimentação e bebidas",
+      "tipo": "Despesa de consumo",
+      "valor": 4.33,
+      "moeda": "USD",
+      "pendente": false
+    },
+    {
+      "data": "2026-11-08",
+      "descricao": "United Airlines",
+      "estabelecimento": "United Airlines",
+      "categoria": "Viagens",
+      "tipo": "Crédito associado a viagens",
+      "valor": -500,
+      "moeda": "USD",
+      "pendente": false
+    },
+    {
+      "data": "2026-11-08",
+      "descricao": "Touchstone Climbing",
+      "estabelecimento": "Touchstone Climbing",
+      "categoria": "Cuidados pessoais",
+      "tipo": "Despesa de consumo",
+      "valor": 78.5,
+      "moeda": "USD",
+      "pendente": false
+    },
+    {
+      "data": "2026-11-09",
+      "descricao": "CD DEPOSIT .INITIAL.",
+      "estabelecimento": null,
+      "categoria": "Transferência de saída",
+      "tipo": "Transferência de saída",
+      "valor": 1000,
+      "moeda": "USD",
+      "pendente": false
+    },
+    {
+      "data": "2026-11-09",
+      "descricao": "ACH Electronic CreditGUSTO PAY",
+      "estabelecimento": null,
+      "categoria": "Transferência de saída",
+      "tipo": "Transferência de saída",
+      "valor": 5850,
+      "moeda": "USD",
+      "pendente": false
+    },
+    {
+      "data": "2026-11-10",
+      "descricao": "Uber SF**POOL**",
+      "estabelecimento": "Uber",
+      "categoria": "Transporte",
+      "tipo": "Despesa de consumo",
+      "valor": 5.4,
+      "moeda": "USD",
+      "pendente": false
+    },
+    {
+      "data": "2026-11-10",
+      "descricao": "CREDIT CARD PAYMENT",
+      "estabelecimento": null,
+      "categoria": "Pagamentos de dívida",
+      "tipo": "Pagamento de cartão",
+      "valor": 25,
+      "moeda": "USD",
+      "pendente": false
+    },
+    {
+      "data": "2026-11-19",
+      "descricao": "Madison Bicycle Shop",
+      "estabelecimento": "Madison Bicycle Shop",
+      "categoria": "Transporte",
+      "tipo": "Despesa de consumo",
+      "valor": 500,
+      "moeda": "USD",
+      "pendente": false
+    },
+    {
+      "data": "2026-11-19",
+      "descricao": "KFC",
+      "estabelecimento": "KFC",
+      "categoria": "Alimentação e bebidas",
+      "tipo": "Despesa de consumo",
+      "valor": 500,
+      "moeda": "USD",
+      "pendente": false
+    },
+    {
+      "data": "2026-11-19",
+      "descricao": "AUTOMATIC PAYMENT - THANK",
+      "estabelecimento": null,
+      "categoria": "Pagamentos de dívida",
+      "tipo": "Outro pagamento de dívida",
+      "valor": 2078.5,
+      "moeda": "USD",
+      "pendente": false
+    },
+    {
+      "data": "2026-11-20",
+      "descricao": "Tectra Inc",
+      "estabelecimento": "Tectra Inc",
+      "categoria": "Moradia e serviços essenciais",
+      "tipo": "Despesa de consumo",
+      "valor": 500,
+      "moeda": "USD",
+      "pendente": false
+    },
+    {
+      "data": "2026-11-23",
+      "descricao": "Uber SF**POOL**",
+      "estabelecimento": "Uber",
+      "categoria": "Transporte",
+      "tipo": "Despesa de consumo",
+      "valor": 6.33,
+      "moeda": "USD",
+      "pendente": false
+    },
+    {
+      "data": "2026-11-25",
+      "descricao": "United Airlines",
+      "estabelecimento": "United Airlines",
+      "categoria": "Viagens",
+      "tipo": "Despesa de consumo",
+      "valor": 500,
+      "moeda": "USD",
+      "pendente": false
+    },
+    {
+      "data": "2026-12-05",
+      "descricao": "INTRST PYMNT",
+      "estabelecimento": null,
+      "categoria": "Transferência de entrada",
+      "tipo": "Transferência de entrada",
+      "valor": -4.22,
+      "moeda": "USD",
+      "pendente": false
+    },
+    {
+      "data": "2026-12-06",
+      "descricao": "SparkFun",
+      "estabelecimento": "SparkFun",
+      "categoria": "Mercadorias em geral",
+      "tipo": "Despesa de consumo",
+      "valor": 89.4,
+      "moeda": "USD",
+      "pendente": false
+    },
+    {
+      "data": "2026-12-07",
+      "descricao": "McDonald's",
+      "estabelecimento": "McDonald's",
+      "categoria": "Alimentação e bebidas",
+      "tipo": "Despesa de consumo",
+      "valor": 12,
+      "moeda": "USD",
+      "pendente": false
+    },
+    {
+      "data": "2026-12-07",
+      "descricao": "Starbucks",
+      "estabelecimento": "Starbucks",
+      "categoria": "Alimentação e bebidas",
+      "tipo": "Despesa de consumo",
+      "valor": 4.33,
+      "moeda": "USD",
+      "pendente": false
+    },
+    {
+      "data": "2026-12-08",
+      "descricao": "United Airlines",
+      "estabelecimento": "United Airlines",
+      "categoria": "Viagens",
+      "tipo": "Crédito associado a viagens",
+      "valor": -500,
+      "moeda": "USD",
+      "pendente": false
+    },
+    {
+      "data": "2026-12-08",
+      "descricao": "Touchstone Climbing",
+      "estabelecimento": "Touchstone Climbing",
+      "categoria": "Cuidados pessoais",
+      "tipo": "Despesa de consumo",
+      "valor": 78.5,
+      "moeda": "USD",
+      "pendente": false
+    },
+    {
+      "data": "2026-12-09",
+      "descricao": "CD DEPOSIT .INITIAL.",
+      "estabelecimento": null,
+      "categoria": "Transferência de saída",
+      "tipo": "Transferência de saída",
+      "valor": 1000,
+      "moeda": "USD",
+      "pendente": false
+    },
+    {
+      "data": "2026-12-09",
+      "descricao": "ACH Electronic CreditGUSTO PAY",
+      "estabelecimento": null,
+      "categoria": "Transferência de saída",
+      "tipo": "Transferência de saída",
+      "valor": 5850,
+      "moeda": "USD",
+      "pendente": false
+    },
+    {
+      "data": "2026-12-10",
+      "descricao": "Uber SF**POOL**",
+      "estabelecimento": "Uber",
+      "categoria": "Transporte",
+      "tipo": "Despesa de consumo",
+      "valor": 5.4,
+      "moeda": "USD",
+      "pendente": false
+    },
+    {
+      "data": "2026-12-10",
+      "descricao": "CREDIT CARD PAYMENT",
+      "estabelecimento": null,
+      "categoria": "Pagamentos de dívida",
+      "tipo": "Pagamento de cartão",
+      "valor": 25,
+      "moeda": "USD",
+      "pendente": false
+    }
+  ],
+  "despesas_por_categoria": [
+    {
+      "categoria": "Alimentação e bebidas",
+      "percentual": 23.51,
+      "quantidade": 9,
+      "total": 1548.99
+    },
+    {
+      "categoria": "Transporte",
+      "percentual": 23.3,
+      "quantidade": 9,
+      "total": 1535.19
+    },
+    {
+      "categoria": "Moradia e serviços essenciais",
+      "percentual": 22.77,
+      "quantidade": 3,
+      "total": 1500
+    },
+    {
+      "categoria": "Viagens",
+      "percentual": 22.77,
+      "quantidade": 3,
+      "total": 1500
+    },
+    {
+      "categoria": "Mercadorias em geral",
+      "percentual": 4.07,
+      "quantidade": 3,
+      "total": 268.2
+    },
+    {
+      "categoria": "Cuidados pessoais",
+      "percentual": 3.57,
+      "quantidade": 3,
+      "total": 235.5
+    }
+  ],
+  "gastos_por_estabelecimento": [
+    {
+      "estabelecimento": "Madison Bicycle Shop",
+      "ticket_medio": 500,
+      "frequencia": "A cada 30 dias",
+      "quantidade": 3,
+      "total": 1500
+    },
+    {
+      "estabelecimento": "KFC",
+      "ticket_medio": 500,
+      "frequencia": "A cada 30 dias",
+      "quantidade": 3,
+      "total": 1500
+    },
+    {
+      "estabelecimento": "Tectra Inc",
+      "ticket_medio": 500,
+      "frequencia": "A cada 30 dias",
+      "quantidade": 3,
+      "total": 1500
+    },
+    {
+      "estabelecimento": "Uber",
+      "ticket_medio": 5.87,
+      "frequencia": "Duas compras por ciclo observado",
+      "quantidade": 6,
+      "total": 35.19
+    },
+    {
+      "estabelecimento": "United Airlines",
+      "ticket_medio": 500,
+      "frequencia": "A cada 30 dias",
+      "quantidade": 3,
+      "total": 1500
+    },
+    {
+      "estabelecimento": "SparkFun",
+      "ticket_medio": 89.4,
+      "frequencia": "A cada 30 dias",
+      "quantidade": 3,
+      "total": 268.2
+    },
+    {
+      "estabelecimento": "McDonald's",
+      "ticket_medio": 12,
+      "frequencia": "A cada 30 dias",
+      "quantidade": 3,
+      "total": 36
+    },
+    {
+      "estabelecimento": "Starbucks",
+      "ticket_medio": 4.33,
+      "frequencia": "A cada 30 dias",
+      "quantidade": 3,
+      "total": 12.99
+    },
+    {
+      "estabelecimento": "Touchstone Climbing",
+      "ticket_medio": 78.5,
+      "frequencia": "A cada 30 dias",
+      "quantidade": 3,
+      "total": 235.5
+    }
+  ],
+  "possiveis_despesas_recorrentes": [
+    {
+      "estabelecimento": "Madison Bicycle Shop",
+      "valor_individual": 500,
+      "datas": [
+        "2026-09-20",
+        "2026-10-20",
+        "2026-11-19"
+      ],
+      "intervalo_dias": 30,
+      "confirmada": null,
+      "quantidade": 3,
+      "total": 1500
+    },
+    {
+      "estabelecimento": "KFC",
+      "valor_individual": 500,
+      "datas": [
+        "2026-09-20",
+        "2026-10-20",
+        "2026-11-19"
+      ],
+      "intervalo_dias": 30,
+      "confirmada": null,
+      "quantidade": 3,
+      "total": 1500
+    },
+    {
+      "estabelecimento": "Tectra Inc",
+      "valor_individual": 500,
+      "datas": [
+        "2026-09-21",
+        "2026-10-21",
+        "2026-11-20"
+      ],
+      "intervalo_dias": 30,
+      "confirmada": null,
+      "quantidade": 3,
+      "total": 1500
+    },
+    {
+      "estabelecimento": "Uber",
+      "valor_individual": 6.33,
+      "datas": [
+        "2026-09-24",
+        "2026-10-24",
+        "2026-11-23"
+      ],
+      "intervalo_dias": 30,
+      "confirmada": null,
+      "quantidade": 3,
+      "total": 18.99
+    },
+    {
+      "estabelecimento": "United Airlines",
+      "valor_individual": 500,
+      "datas": [
+        "2026-09-26",
+        "2026-10-26",
+        "2026-11-25"
+      ],
+      "intervalo_dias": 30,
+      "confirmada": null,
+      "quantidade": 3,
+      "total": 1500
+    },
+    {
+      "estabelecimento": "SparkFun",
+      "valor_individual": 89.4,
+      "datas": [
+        "2026-10-07",
+        "2026-11-06",
+        "2026-12-06"
+      ],
+      "intervalo_dias": 30,
+      "confirmada": null,
+      "quantidade": 3,
+      "total": 268.2
+    },
+    {
+      "estabelecimento": "McDonald's",
+      "valor_individual": 12,
+      "datas": [
+        "2026-10-08",
+        "2026-11-07",
+        "2026-12-07"
+      ],
+      "intervalo_dias": 30,
+      "confirmada": null,
+      "quantidade": 3,
+      "total": 36
+    },
+    {
+      "estabelecimento": "Starbucks",
+      "valor_individual": 4.33,
+      "datas": [
+        "2026-10-08",
+        "2026-11-07",
+        "2026-12-07"
+      ],
+      "intervalo_dias": 30,
+      "confirmada": null,
+      "quantidade": 3,
+      "total": 12.99
+    },
+    {
+      "estabelecimento": "Touchstone Climbing",
+      "valor_individual": 78.5,
+      "datas": [
+        "2026-10-09",
+        "2026-11-08",
+        "2026-12-08"
+      ],
+      "intervalo_dias": 30,
+      "confirmada": null,
+      "quantidade": 3,
+      "total": 235.5
+    },
+    {
+      "estabelecimento": "Uber",
+      "valor_individual": 5.4,
+      "datas": [
+        "2026-10-11",
+        "2026-11-10",
+        "2026-12-10"
+      ],
+      "intervalo_dias": 30,
+      "confirmada": null,
+      "quantidade": 3,
+      "total": 16.2
+    }
+  ],
+  "evolucao_mensal": [
+    {
+      "mes": "2026-09",
+      "cobertura": "parcial",
+      "ticket_medio": 401.27,
+      "variacao_percentual_mes_completo_anterior": null,
+      "quantidade": 5,
+      "total": 2006.33
+    },
+    {
+      "mes": "2026-10",
+      "cobertura": "completa no intervalo",
+      "ticket_medio": 219.6,
+      "variacao_percentual_mes_completo_anterior": null,
+      "quantidade": 10,
+      "total": 2195.96
+    },
+    {
+      "mes": "2026-11",
+      "cobertura": "completa no intervalo",
+      "ticket_medio": 219.6,
+      "variacao_percentual_mes_completo_anterior": 0,
+      "quantidade": 10,
+      "total": 2195.96
+    },
+    {
+      "mes": "2026-12",
+      "cobertura": "parcial",
+      "ticket_medio": 37.93,
+      "variacao_percentual_mes_completo_anterior": null,
+      "quantidade": 5,
+      "total": 189.63
+    }
+  ],
+  "padroes_de_gastos": [
+    {
+      "descricao": "Quatro categorias concentram as despesas",
+      "categorias": [
+        "Alimentação e bebidas",
+        "Transporte",
+        "Moradia e serviços essenciais",
+        "Viagens"
+      ],
+      "total": 6084.18,
+      "percentual": 92.35
+    },
+    {
+      "descricao": "Compras repetidas de alto valor em quatro estabelecimentos",
+      "estabelecimentos": [
+        "KFC",
+        "Madison Bicycle Shop",
+        "Tectra Inc",
+        "United Airlines"
+      ],
+      "compras": 12,
+      "valor_individual": 500,
+      "total": 6000,
+      "percentual": 91.08
+    },
+    {
+      "descricao": "Concentração na segunda quinzena dos meses completos",
+      "meses": [
+        "2026-10",
+        "2026-11"
+      ],
+      "total": 4391.92,
+      "primeira_quinzena": {
+        "total": 379.26,
+        "percentual": 8.64
+      },
+      "segunda_quinzena": {
+        "total": 4012.66,
+        "percentual": 91.36
+      }
+    }
+  ],
+  "recomendacoes_financeiras": [
+    "Revisar as compras de KFC e Madison Bicycle Shop antes de definir orçamentos por categoria.",
+    "Conciliar os créditos da United Airlines com as compras de passagens.",
+    "Monitorar as compras recorrentes de maior valor e confirmar compromissos fixos.",
+    "Planejar o caixa por quinzena e acompanhar os pagamentos de dívidas separadamente."
+  ],
+  "limitacoes": [
+    "Dados fictícios com padrões possivelmente gerados pela Sandbox. As recorrências não comprovam assinaturas.",
+    "Setembro e dezembro são parciais. Dois meses completos não permitem estimar sazonalidade.",
+    "Sem renda identificada para calcular taxa de poupança.",
+    "Não há confirmação de estorno para os créditos de viagens.",
+    "Descrições sem referências numéricas. Alguns estabelecimentos foram identificados pela descrição, como na análise anterior.",
+    "A data de referência dos saldos não foi informada. Os saldos não representam necessariamente o fechamento do período.",
+    "Valores indisponíveis são nulos. Percentuais arredondados podem não somar exatamente 100%."
+  ]
+}
